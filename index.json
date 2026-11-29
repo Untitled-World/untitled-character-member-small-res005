@@ -1,0 +1,1089 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-character-member-small-res005",
+  "kind": "member_small",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-29T13:39:24.069748+00:00",
+  "bundleCount": 55,
+  "fileCount": 93,
+  "totalBytes": 58236920,
+  "files": [
+    {
+      "path": "res005_no001/card_normal.png",
+      "bundleName": "character/member_small/res005_no001",
+      "sha256": "69b6ecc25488c27e6ce24f31480e0156604cd913879005aa3680ec0709f62fb6",
+      "size": 200576,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no002/card_normal.png",
+      "bundleName": "character/member_small/res005_no002",
+      "sha256": "2be89cec9672978d3c28f47411206638cf2e22f726bdcdcb5a2e9aad83a1ec41",
+      "size": 267702,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no003/card_normal.png",
+      "bundleName": "character/member_small/res005_no003",
+      "sha256": "6e4ab64a9d39a87c35a09ae93864722056ad126d77811cb86bd5bff05c91217b",
+      "size": 620754,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no003/card_after_training.png",
+      "bundleName": "character/member_small/res005_no003",
+      "sha256": "df07a6d036139a1c56a66df348954017ae677a77fa54ab09055c5ad7dbae46c1",
+      "size": 879431,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no005/card_after_training.png",
+      "bundleName": "character/member_small/res005_no005",
+      "sha256": "2c88788ea7e95fe9dbdce015a8a691f8a76926dda4dce5662c0c70c0987e8841",
+      "size": 799532,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no005/card_normal.png",
+      "bundleName": "character/member_small/res005_no005",
+      "sha256": "5eedeb9d7696f35ca82ee7018c2150c7a7c4b5b917340636d496faabdf3a8b45",
+      "size": 829107,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no006/card_normal.png",
+      "bundleName": "character/member_small/res005_no006",
+      "sha256": "30d0902f1f596f06710d7bc430f007a008d5b5ca9b54bc9fad93187bc71b5427",
+      "size": 277551,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no007/card_after_training.png",
+      "bundleName": "character/member_small/res005_no007",
+      "sha256": "393f9714e14e6c68a451f9996f1b10c4569cc58e385154362b1d5b11a364a9c8",
+      "size": 640727,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no007/card_normal.png",
+      "bundleName": "character/member_small/res005_no007",
+      "sha256": "138fddcd51308a4f89cbe4412756ebca64b7e45e5799663c1a86e5b52edb3560",
+      "size": 600121,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no008/card_normal.png",
+      "bundleName": "character/member_small/res005_no008",
+      "sha256": "5c2f2c9d726fd7394bebfddcf1814340b44bbfd47a6ca258815baefc3b17bb95",
+      "size": 725478,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no008/card_after_training.png",
+      "bundleName": "character/member_small/res005_no008",
+      "sha256": "f6ccce1298a4a2364e6ae77bb9266290787b074db8839d00fb6e04d27a90422d",
+      "size": 760131,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no009/card_after_training.png",
+      "bundleName": "character/member_small/res005_no009",
+      "sha256": "3313439700cdd7b14936642a63520d3eb319f94c09a0ee3388113ba7ac9c06c9",
+      "size": 826158,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no009/card_normal.png",
+      "bundleName": "character/member_small/res005_no009",
+      "sha256": "9231a6c6c01cdeefa280e98800d988b3c446eab92708d1daab71f0d25844948a",
+      "size": 777110,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no010/card_normal.png",
+      "bundleName": "character/member_small/res005_no010",
+      "sha256": "6ee2cb6151d84bad2da493bc3800109351557d1d1f50252a1d56bebcbc5a998e",
+      "size": 270848,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no011/card_normal.png",
+      "bundleName": "character/member_small/res005_no011",
+      "sha256": "ba1fd76e2b221e550c5dc90b03f73f770c0c2de80ddf6de8ba441dee6f326298",
+      "size": 512532,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no011/card_after_training.png",
+      "bundleName": "character/member_small/res005_no011",
+      "sha256": "dbec70f4841d1a80fc999f6ae036faedd1ea9b24c5963f025f2a50fdd3bef12c",
+      "size": 729927,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no012/card_normal.png",
+      "bundleName": "character/member_small/res005_no012",
+      "sha256": "f7af0a0b690b075c08bebb93780a2abeb5f4a4dbc7f5399039b7dfeed0d0e99f",
+      "size": 625751,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no012/card_after_training.png",
+      "bundleName": "character/member_small/res005_no012",
+      "sha256": "124a2b5c5449a7716cfe4e452768b15ea5182960d5302a3d836529346d208ee8",
+      "size": 755227,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no013/card_after_training.png",
+      "bundleName": "character/member_small/res005_no013",
+      "sha256": "cb488bf762f2fcd264a72eceeabae0dfa89d04d3fdb577be9bb92238a59977d0",
+      "size": 921888,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no013/card_normal.png",
+      "bundleName": "character/member_small/res005_no013",
+      "sha256": "0184d7d0049bf088abc2f719f92e818d39677a133862f328c3fc5e61e30a2008",
+      "size": 545031,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no014/card_normal.png",
+      "bundleName": "character/member_small/res005_no014",
+      "sha256": "8a4fd4862651d155f721709b74660fc2f53063fe8bd57cb099d708f18cd369eb",
+      "size": 669420,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no015/card_after_training.png",
+      "bundleName": "character/member_small/res005_no015",
+      "sha256": "e6f0664a4cda544a5867db6d21c9d23b850121b360591f5ad525a60ce9b83b7b",
+      "size": 798461,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no015/card_normal.png",
+      "bundleName": "character/member_small/res005_no015",
+      "sha256": "d6261a00be9fcd5c689470a23dfa97b4a696e49f7404635d19bbde8b4acf3805",
+      "size": 657475,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no016/card_normal.png",
+      "bundleName": "character/member_small/res005_no016",
+      "sha256": "09305e97350183ea48ba61cbd1531c9365ef62968fcc0dd42cdb54aae8eef461",
+      "size": 572820,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no016/card_after_training.png",
+      "bundleName": "character/member_small/res005_no016",
+      "sha256": "e75d1ccf37ddb06a33e2eb817f3834da337093e62159043adc70e88db3684a48",
+      "size": 735602,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no017/card_after_training.png",
+      "bundleName": "character/member_small/res005_no017",
+      "sha256": "1f8af39dc78006f6e691ae2ca9148b966b461d1bc45e7ccbfb46b24457a9d9ad",
+      "size": 641662,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no017/card_normal.png",
+      "bundleName": "character/member_small/res005_no017",
+      "sha256": "913410e8cdd549a5a3aee042b6766d963c79be5e8e23a65bb258ad808b60fdcf",
+      "size": 696642,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no018/card_after_training.png",
+      "bundleName": "character/member_small/res005_no018",
+      "sha256": "f66469bc8b5fd041ee8ccf4ecae684287a3d1ce24a6456005901ea927cb036ba",
+      "size": 695500,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no018/card_normal.png",
+      "bundleName": "character/member_small/res005_no018",
+      "sha256": "a8dcf8032ba2bd13b0a9248466651271e7cdd7fc0ef1715a40085d9554fad75e",
+      "size": 671118,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no019/card_after_training.png",
+      "bundleName": "character/member_small/res005_no019",
+      "sha256": "614631d1d73aa2af2ac17ae8162f377c989df0d4dfd022800e5af507c7035d4c",
+      "size": 906464,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no019/card_normal.png",
+      "bundleName": "character/member_small/res005_no019",
+      "sha256": "851f8b87f45b83f4d051cbd152987846f30af20e181faed74380cfcc41449e36",
+      "size": 645420,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no020/card_normal.png",
+      "bundleName": "character/member_small/res005_no020",
+      "sha256": "c34f712bcc3867fd15cd2e637295dfab2865f8fa2d9465248ff1266d81d56b8c",
+      "size": 616851,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no020/card_after_training.png",
+      "bundleName": "character/member_small/res005_no020",
+      "sha256": "9116bbc9c4dc834efd24bada2624e2625984933d6b2771f897c80a2028b93478",
+      "size": 632788,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no021/card_after_training.png",
+      "bundleName": "character/member_small/res005_no021",
+      "sha256": "5dc6d9902392b28300b9974cfb46481c6cf643cc5dbdd52d62954b76c4e9fc39",
+      "size": 759620,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no021/card_normal.png",
+      "bundleName": "character/member_small/res005_no021",
+      "sha256": "28f4e8078441ad9199594ee81948d2b8d9668f36f06bdec0de698e47c0c5a285",
+      "size": 635124,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no022/card_normal.png",
+      "bundleName": "character/member_small/res005_no022",
+      "sha256": "824d20aee94c88c1cd1920d82d0fe07410e6b7a133461b3f8e4afd0137ed8f27",
+      "size": 977340,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no023/card_normal.png",
+      "bundleName": "character/member_small/res005_no023",
+      "sha256": "f665b5db321b564d63fdf62ab9b8bb61f571e3b1cdca6f671ccd701c030d9247",
+      "size": 235455,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no024/card_normal.png",
+      "bundleName": "character/member_small/res005_no024",
+      "sha256": "f2879b1221edbc2aecd3e0c8562da85fad9c6471e7047d5615edef5c19f6cd23",
+      "size": 621446,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no024/card_after_training.png",
+      "bundleName": "character/member_small/res005_no024",
+      "sha256": "fc00a2779885438852fa2af354f993b460d8df8351edd131a7ecf07dd4b927f3",
+      "size": 779176,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no025/card_normal.png",
+      "bundleName": "character/member_small/res005_no025",
+      "sha256": "f2cb169f935004931663a146cc3d586167a23bea6c4fd608b0396daadcb227cf",
+      "size": 767160,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no025/card_after_training.png",
+      "bundleName": "character/member_small/res005_no025",
+      "sha256": "d53e7ac1f6c32b8f8f2f5de5d09d56d19c9cda41fa75b9b066b335455f74b3b6",
+      "size": 849274,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no026/card_normal.png",
+      "bundleName": "character/member_small/res005_no026",
+      "sha256": "61a37d22664c89205ff422f2b4620abcd64eabd89762ac21a132f44dc96f9032",
+      "size": 252567,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no027/card_normal.png",
+      "bundleName": "character/member_small/res005_no027",
+      "sha256": "1aa3ac665669525a0d56168b64e65c0e565ac18043a8868b2cfa227c380652f1",
+      "size": 518414,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no027/card_after_training.png",
+      "bundleName": "character/member_small/res005_no027",
+      "sha256": "8c51e5d1cc21c88b14cf5bf1b823c9e9c7dd48bf2e0ed26517999b58446ce56c",
+      "size": 585081,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no028/card_normal.png",
+      "bundleName": "character/member_small/res005_no028",
+      "sha256": "0c94696ba26f30295f27d1f3ae2191ebcc8584bcb3f5a89c4e5e5313cbf6a999",
+      "size": 257825,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no029/card_normal.png",
+      "bundleName": "character/member_small/res005_no029",
+      "sha256": "d1916e6b07f6db47d1297225ee45c9692202b71999af84e651a2acae2b107113",
+      "size": 240189,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no030/card_after_training.png",
+      "bundleName": "character/member_small/res005_no030",
+      "sha256": "2979f1f61a4c8817ad79cbb723a9e3efdc04b7c158640302923b664308662a8a",
+      "size": 785233,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no030/card_normal.png",
+      "bundleName": "character/member_small/res005_no030",
+      "sha256": "f6c5ea10cb6790f50db6cd482b24e253044a7695d28cc05ec891839f04d9ca59",
+      "size": 744388,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no031/card_normal.png",
+      "bundleName": "character/member_small/res005_no031",
+      "sha256": "6105863d54d44a06d7bdab991090f9917e321b8809a7830eb2475be23ca392a5",
+      "size": 758015,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no031/card_after_training.png",
+      "bundleName": "character/member_small/res005_no031",
+      "sha256": "13df9a3f2828a4d40e28cad78e0767985c323523a262fb371b89c5e96d58f114",
+      "size": 632991,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no032/card_after_training.png",
+      "bundleName": "character/member_small/res005_no032",
+      "sha256": "afd1194146149dfe3651d25c77535539e7eb5d1dab6bc1c6d96b652daf32c93a",
+      "size": 801392,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no032/card_normal.png",
+      "bundleName": "character/member_small/res005_no032",
+      "sha256": "ebd4fd92ca29fc91754e7a928ba19b988d58a07872495ea41818413f51d2b5f8",
+      "size": 628298,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no033/card_after_training.png",
+      "bundleName": "character/member_small/res005_no033",
+      "sha256": "118d7c7f7438f4a365e53bb6c9775381487626d9d1c782bcaa430c95fc95a497",
+      "size": 779273,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no033/card_normal.png",
+      "bundleName": "character/member_small/res005_no033",
+      "sha256": "896d82872415c789e1f4f1b90ebdf804cab977cdb03b431a8c385175672d7dc9",
+      "size": 664457,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no034/card_after_training.png",
+      "bundleName": "character/member_small/res005_no034",
+      "sha256": "4ea0f11b60fcf3c8042fbc70da1057861523ed5ba924d236ab99761b2d151083",
+      "size": 532417,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no034/card_normal.png",
+      "bundleName": "character/member_small/res005_no034",
+      "sha256": "0c40c717f0f95159d9eee57cc018ebbe755f70801de802ef8b192fb73b0a4e32",
+      "size": 512812,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no035/card_normal.png",
+      "bundleName": "character/member_small/res005_no035",
+      "sha256": "c6bdb3d5b010b37a1a042b189d6e042e8f58ee5ebbee84a5fcac130cc83da0b2",
+      "size": 476791,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no036/card_after_training.png",
+      "bundleName": "character/member_small/res005_no036",
+      "sha256": "38d643aa4c7c87aff2a52bb14394fcac889ff79f00fa654c55935f62b3e40a10",
+      "size": 643833,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no036/card_normal.png",
+      "bundleName": "character/member_small/res005_no036",
+      "sha256": "0ca291574c2442b51d28da3f81500f831f80d3d20cbc88b698fc72eece3e13cc",
+      "size": 600684,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no037/card_normal.png",
+      "bundleName": "character/member_small/res005_no037",
+      "sha256": "b003ea12bcce973f4675e17689d7e7a5ffe9ef49ae18fc826cf9fe2c5011fc60",
+      "size": 552396,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no037/card_after_training.png",
+      "bundleName": "character/member_small/res005_no037",
+      "sha256": "2999a43af4e943dd9dc9f5b118c21db6927b37aad05894614fa74f89ef0ccadd",
+      "size": 612595,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no038/card_normal.png",
+      "bundleName": "character/member_small/res005_no038",
+      "sha256": "edb5b9e37ab8232c555c221650526c7d3ac716cebe859a6037cb0f3fcdead70f",
+      "size": 196096,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no039/card_normal.png",
+      "bundleName": "character/member_small/res005_no039",
+      "sha256": "4b69aed0e5cebae1ef3687eaf174c1322fee6ecf91f0185095018e966ca236f0",
+      "size": 646626,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no039/card_after_training.png",
+      "bundleName": "character/member_small/res005_no039",
+      "sha256": "cf7001afc1a69702662c8c7b4c9280537dae791e5b949ae0432861afe599a916",
+      "size": 718641,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no040/card_normal.png",
+      "bundleName": "character/member_small/res005_no040",
+      "sha256": "9b14d1c7df554d208c5bdad6c19e5f6b90acfdc848010808fc15e12773ddfb64",
+      "size": 194568,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no041/card_after_training.png",
+      "bundleName": "character/member_small/res005_no041",
+      "sha256": "a8e524f17c955eb1b11c6548155f70f72d6972b791b12f69e2de66bf31bdb89b",
+      "size": 945219,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no041/card_normal.png",
+      "bundleName": "character/member_small/res005_no041",
+      "sha256": "3d24f07007c6323ac3875e5bcf887a5815ec7faaf039193592d2010f1835a45b",
+      "size": 655839,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no042/card_normal.png",
+      "bundleName": "character/member_small/res005_no042",
+      "sha256": "6121cb820b9c3b133d541c0104242ddd2ddefd1528a32e1224c54367f07340f9",
+      "size": 192093,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no043/card_normal.png",
+      "bundleName": "character/member_small/res005_no043",
+      "sha256": "2dae5574b58722a74303d20518ab98b8a8d0294a5d540b9290e2e5a367571db3",
+      "size": 681363,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no044/card_after_training.png",
+      "bundleName": "character/member_small/res005_no044",
+      "sha256": "709ce4e4b46509f54d4857b39d9f660176928896eb0f7a83c3520b1089458afe",
+      "size": 679445,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no044/card_normal.png",
+      "bundleName": "character/member_small/res005_no044",
+      "sha256": "ace377495f1f8530fb58fd311762ba338726d667585106f36ade7cd03de13528",
+      "size": 576104,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no045/card_normal.png",
+      "bundleName": "character/member_small/res005_no045",
+      "sha256": "64252887e506878e16974048fe1abececae750c38c6bd94014288954be84a6b2",
+      "size": 456386,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no045/card_after_training.png",
+      "bundleName": "character/member_small/res005_no045",
+      "sha256": "95cdc635deb1b4adbd6c9f6b3ef52bb0f06d0c163646cda11c420ec0ab7e882b",
+      "size": 697035,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no046/card_normal.png",
+      "bundleName": "character/member_small/res005_no046",
+      "sha256": "b361750ceec69f9578ee2c53cdf6da7cc52956e42930bd1495569bbf9f82032d",
+      "size": 500039,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no046/card_after_training.png",
+      "bundleName": "character/member_small/res005_no046",
+      "sha256": "6006e47d6baac6e06a4d403196a90cd1a302fc965fa084684d42033759dbcd28",
+      "size": 725429,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no047/card_normal.png",
+      "bundleName": "character/member_small/res005_no047",
+      "sha256": "e36ebede679b8d58d7982e49972d619919cd12b49d38647c36673dc514b4b449",
+      "size": 611468,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no047/card_after_training.png",
+      "bundleName": "character/member_small/res005_no047",
+      "sha256": "8b7e865a134af4e93cb73ba89fbcc71d1eccb7a7464b9ecd8a14a26bd3bfae74",
+      "size": 516829,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no048/card_normal.png",
+      "bundleName": "character/member_small/res005_no048",
+      "sha256": "638b4e362ac57e24bfc867b018da533c621b01e8a54c02ebb71a01dd15eba006",
+      "size": 642363,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no048/card_after_training.png",
+      "bundleName": "character/member_small/res005_no048",
+      "sha256": "c019099061432426a0a9f55b83b2ea61cbd63c5d5ed0ff5be6e81c0c2439b837",
+      "size": 658696,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no049/card_normal.png",
+      "bundleName": "character/member_small/res005_no049",
+      "sha256": "02cb9240ba01ae2b545abd2c282f2e73f16af44001c6277af21063a2df6160dd",
+      "size": 266554,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no050/card_after_training.png",
+      "bundleName": "character/member_small/res005_no050",
+      "sha256": "bb48d919b81894eb9dd58722e5f1cc5b22af36b123f2037ef4c2f75b27983217",
+      "size": 747118,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no050/card_normal.png",
+      "bundleName": "character/member_small/res005_no050",
+      "sha256": "0bf4370a12d60fa876485988856b8d27a03a9e471b6fa7bf480fbec0c0f90e6b",
+      "size": 602321,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no051/card_after_training.png",
+      "bundleName": "character/member_small/res005_no051",
+      "sha256": "4157b354400b39ebf31ecbd42911239902cc20bb3e684000785116f316487774",
+      "size": 690145,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no051/card_normal.png",
+      "bundleName": "character/member_small/res005_no051",
+      "sha256": "69af462f4712febdf9a1b1776ac8a76db4a84a85048b33391a70db9b7bd30a8f",
+      "size": 631503,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no052/card_normal.png",
+      "bundleName": "character/member_small/res005_no052",
+      "sha256": "9e9fff6e94b023b6275f6f6b678f29dfa3532ddb7a1bd8090d0a9f744ade0bb0",
+      "size": 611165,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no053/card_normal.png",
+      "bundleName": "character/member_small/res005_no053",
+      "sha256": "151b7797a37aaed91f44fc6cc492a6f6d05ff78d532308fe6420473334601d31",
+      "size": 598312,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no053/card_after_training.png",
+      "bundleName": "character/member_small/res005_no053",
+      "sha256": "a94d75498b2b22810b7ff1066d44c646f28725ff39c5e91634876ffa8c931b43",
+      "size": 679803,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no054/card_after_training.png",
+      "bundleName": "character/member_small/res005_no054",
+      "sha256": "cef2e106103ae16398e84f6b6cefc32ea749e1a12df9ffe1ac3b664a0b862aee",
+      "size": 834695,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no054/card_normal.png",
+      "bundleName": "character/member_small/res005_no054",
+      "sha256": "981bdbb18dd494922db6db711055211bb3c9ab44d33552ae016153d2f52bb5f6",
+      "size": 658355,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no055/card_after_training.png",
+      "bundleName": "character/member_small/res005_no055",
+      "sha256": "94d82b1a492cf2b23dd5861061b7c41bed8482a65338698993f91c926bb808be",
+      "size": 1055934,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no055/card_normal.png",
+      "bundleName": "character/member_small/res005_no055",
+      "sha256": "54f0bb65791b1b94bc2e45cceac9eb78c284afaa5590325cf43bf5401149ab25",
+      "size": 569615,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no056/card_after_training.png",
+      "bundleName": "character/member_small/res005_no056",
+      "sha256": "406efd08c659e0b68e7dfdf9fd60b367f737273e8c8d1428f59e4d7069272f29",
+      "size": 754544,
+      "width": 940,
+      "height": 530
+    },
+    {
+      "path": "res005_no056/card_normal.png",
+      "bundleName": "character/member_small/res005_no056",
+      "sha256": "ce056dd7d2ec480de642d23600fd433e99610876eefa42a769131b4d9fb36935",
+      "size": 532566,
+      "width": 940,
+      "height": 530
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/character/member_small/res005_no001",
+      "bundleName": "character/member_small/res005_no001",
+      "sha256": "9acfbb56100ae9c3b632a96a52c7e5182653dcc08e59662899516cc61878a1d9",
+      "size": 54980
+    },
+    {
+      "path": "bundles/character/member_small/res005_no002",
+      "bundleName": "character/member_small/res005_no002",
+      "sha256": "6623824df097ac32c4c6b72793d07bfadb88af19c28b3e046910be8dfa691b57",
+      "size": 72720
+    },
+    {
+      "path": "bundles/character/member_small/res005_no003",
+      "bundleName": "character/member_small/res005_no003",
+      "sha256": "1440f3b3b9db496dea51d2bdce8020b605f66ed1a349eb14b3e06ca2320b2356",
+      "size": 429879
+    },
+    {
+      "path": "bundles/character/member_small/res005_no005",
+      "bundleName": "character/member_small/res005_no005",
+      "sha256": "3319325a1290df6bdab3ef8550dd683c8b9f60a5ebe4e19d1053419ebf738f69",
+      "size": 426097
+    },
+    {
+      "path": "bundles/character/member_small/res005_no006",
+      "bundleName": "character/member_small/res005_no006",
+      "sha256": "cf6fee5afc884937bf1fbcddfe4d715be36949df895fbe1e1e553e3acfb24169",
+      "size": 76084
+    },
+    {
+      "path": "bundles/character/member_small/res005_no007",
+      "bundleName": "character/member_small/res005_no007",
+      "sha256": "f40b81a773054e50b25dbd86517ea513a0273fcd41088e29c57764e4faf3801a",
+      "size": 420683
+    },
+    {
+      "path": "bundles/character/member_small/res005_no008",
+      "bundleName": "character/member_small/res005_no008",
+      "sha256": "0ac7705a5ad10c18bf52add82bfb7b5bc0466568145ba6832c9e8d4ba2fcda61",
+      "size": 422947
+    },
+    {
+      "path": "bundles/character/member_small/res005_no009",
+      "bundleName": "character/member_small/res005_no009",
+      "sha256": "7fcafdcf227413b07a827d2ae71bdbc0d7345483ef423adf63ef8edb34861d1c",
+      "size": 434390
+    },
+    {
+      "path": "bundles/character/member_small/res005_no010",
+      "bundleName": "character/member_small/res005_no010",
+      "sha256": "0d404c1d5750cf628182ff382dc94aac98c6093ed10a8e15f5cd4cf365e23ee1",
+      "size": 74344
+    },
+    {
+      "path": "bundles/character/member_small/res005_no011",
+      "bundleName": "character/member_small/res005_no011",
+      "sha256": "9caaae7100dd8744250dedfb329611a389311ad58436fa28f560e3a0736e4d1c",
+      "size": 407665
+    },
+    {
+      "path": "bundles/character/member_small/res005_no012",
+      "bundleName": "character/member_small/res005_no012",
+      "sha256": "794671f1f15bc50b4d134985a24f786858c9f1ba68cbb8902a54425cf86d2cbd",
+      "size": 418729
+    },
+    {
+      "path": "bundles/character/member_small/res005_no013",
+      "bundleName": "character/member_small/res005_no013",
+      "sha256": "eddf1638837560f0b30f8772c707c2741f926f96d7e8a8eadc0a4d5f34d48885",
+      "size": 378807
+    },
+    {
+      "path": "bundles/character/member_small/res005_no014",
+      "bundleName": "character/member_small/res005_no014",
+      "sha256": "be568f9fff1d2f7c255a4506009ba03d1d325d510fe8bcacee5f0585cebd3283",
+      "size": 209981
+    },
+    {
+      "path": "bundles/character/member_small/res005_no015",
+      "bundleName": "character/member_small/res005_no015",
+      "sha256": "1780475154f6fecf31b9265a64b8e715741b64d10be02c27444adfda3ce6a2e2",
+      "size": 431095
+    },
+    {
+      "path": "bundles/character/member_small/res005_no016",
+      "bundleName": "character/member_small/res005_no016",
+      "sha256": "6657695ca59b64f7d516feb31d0d1b95507b88ed6d7873c45f993e09614169aa",
+      "size": 433366
+    },
+    {
+      "path": "bundles/character/member_small/res005_no017",
+      "bundleName": "character/member_small/res005_no017",
+      "sha256": "b70938ae803706c1ef2ea96c5026a146b0dc47bc72303fe39e5b197ddbaeb6da",
+      "size": 424672
+    },
+    {
+      "path": "bundles/character/member_small/res005_no018",
+      "bundleName": "character/member_small/res005_no018",
+      "sha256": "75eeb0d4074861bfc5d09c8222ad12fdcc18a92282a1afa7b4c852393f51f928",
+      "size": 426692
+    },
+    {
+      "path": "bundles/character/member_small/res005_no019",
+      "bundleName": "character/member_small/res005_no019",
+      "sha256": "9cbc590cd866c054b1c051f6035be84f3fba4e5e5a6dc8ada1cb37ce993a397e",
+      "size": 437878
+    },
+    {
+      "path": "bundles/character/member_small/res005_no020",
+      "bundleName": "character/member_small/res005_no020",
+      "sha256": "8046b88a5b73578c5497b17c0486f13c0de97f3a19d6ff8b5d0deadc6a5464f6",
+      "size": 405743
+    },
+    {
+      "path": "bundles/character/member_small/res005_no021",
+      "bundleName": "character/member_small/res005_no021",
+      "sha256": "f9d474ee73d753a7046dffc2b6a4a1e777d8491dc47a0270fecad24dff25f9f4",
+      "size": 424126
+    },
+    {
+      "path": "bundles/character/member_small/res005_no022",
+      "bundleName": "character/member_small/res005_no022",
+      "sha256": "316bd3d6db25712d03805bfdf277e7b035f881290919f0bd3ee2d4c010fc1388",
+      "size": 215543
+    },
+    {
+      "path": "bundles/character/member_small/res005_no023",
+      "bundleName": "character/member_small/res005_no023",
+      "sha256": "ab575c8872bced5f0192a4493afc800e23abac88822655c90094698d46d58572",
+      "size": 66969
+    },
+    {
+      "path": "bundles/character/member_small/res005_no024",
+      "bundleName": "character/member_small/res005_no024",
+      "sha256": "5bfeafc13aca7f9322e94e3613bcca285a9883caa2c47e6125100ed6810728e8",
+      "size": 425926
+    },
+    {
+      "path": "bundles/character/member_small/res005_no025",
+      "bundleName": "character/member_small/res005_no025",
+      "sha256": "4b1ec81c83642e42c9823d30a345b16e0340e8e5fdbe33351f66f60409d45777",
+      "size": 423626
+    },
+    {
+      "path": "bundles/character/member_small/res005_no026",
+      "bundleName": "character/member_small/res005_no026",
+      "sha256": "ba3a65bbca99944868e6731a878c2cc781fe74ef80974f742518a01e6a225c18",
+      "size": 70466
+    },
+    {
+      "path": "bundles/character/member_small/res005_no027",
+      "bundleName": "character/member_small/res005_no027",
+      "sha256": "8bf3b16c31f528470be4e97110d63374baaf3710edc742aa973dc52a64e31d43",
+      "size": 423054
+    },
+    {
+      "path": "bundles/character/member_small/res005_no028",
+      "bundleName": "character/member_small/res005_no028",
+      "sha256": "2d70c7468eec17902f163f0164850692637bdb334c9758e2f46729b4f389b504",
+      "size": 73019
+    },
+    {
+      "path": "bundles/character/member_small/res005_no029",
+      "bundleName": "character/member_small/res005_no029",
+      "sha256": "0c5cfb2389dd15a0107ef81bbab2990ffeed1c26b27f253e036e3dc946e70496",
+      "size": 68578
+    },
+    {
+      "path": "bundles/character/member_small/res005_no030",
+      "bundleName": "character/member_small/res005_no030",
+      "sha256": "dc860ce31b796c47971d26a11b5300c37a44baa7dbe33c0fbca5c90a5ed31920",
+      "size": 430262
+    },
+    {
+      "path": "bundles/character/member_small/res005_no031",
+      "bundleName": "character/member_small/res005_no031",
+      "sha256": "e78435bd9db81881a1dd25b0f7711d12436527296590c1375371154ef8a46bb9",
+      "size": 432621
+    },
+    {
+      "path": "bundles/character/member_small/res005_no032",
+      "bundleName": "character/member_small/res005_no032",
+      "sha256": "b57e05330bd1e05cfead83bc872e36a250b3d314730b37c95633e5e893a40aac",
+      "size": 430235
+    },
+    {
+      "path": "bundles/character/member_small/res005_no033",
+      "bundleName": "character/member_small/res005_no033",
+      "sha256": "a639401c7d1c573035d1a206fc164f7ebbbea23fa6735938bb018f7a55d0f764",
+      "size": 428931
+    },
+    {
+      "path": "bundles/character/member_small/res005_no034",
+      "bundleName": "character/member_small/res005_no034",
+      "sha256": "21d9fa94e076e748bf146e3d2a2ff8fbd329748af5ad560aa2a173e00255b63a",
+      "size": 381294
+    },
+    {
+      "path": "bundles/character/member_small/res005_no035",
+      "bundleName": "character/member_small/res005_no035",
+      "sha256": "14185d11630ecd73eb2448a0dbc599dca7d7d1b8d5571ba6e776f49b777df921",
+      "size": 130919
+    },
+    {
+      "path": "bundles/character/member_small/res005_no036",
+      "bundleName": "character/member_small/res005_no036",
+      "sha256": "d26bb615169d7fddcd71ff0e6afa63e53e119cae5e00bf9ec88c9f32d59aa1c7",
+      "size": 419529
+    },
+    {
+      "path": "bundles/character/member_small/res005_no037",
+      "bundleName": "character/member_small/res005_no037",
+      "sha256": "744a2b1107dd0dc8bc7fabea74288f73b3a7a8cdae34dd41141ced0e1c86600e",
+      "size": 402936
+    },
+    {
+      "path": "bundles/character/member_small/res005_no038",
+      "bundleName": "character/member_small/res005_no038",
+      "sha256": "d05fbe6668fbc2a42f42f91c1ffa822ca3ffba403d232d9fd436336f0863dc5f",
+      "size": 61050
+    },
+    {
+      "path": "bundles/character/member_small/res005_no039",
+      "bundleName": "character/member_small/res005_no039",
+      "sha256": "aff8080c2442fdb44f3b659f590de657d270c147f2ea2010a900f3dc7a4fbd0d",
+      "size": 424492
+    },
+    {
+      "path": "bundles/character/member_small/res005_no040",
+      "bundleName": "character/member_small/res005_no040",
+      "sha256": "920fecc85428a212c627371cd0cc64976c55338867f50c1d63a8cdb50c0a966c",
+      "size": 61427
+    },
+    {
+      "path": "bundles/character/member_small/res005_no041",
+      "bundleName": "character/member_small/res005_no041",
+      "sha256": "74af8c4523ce38fffecd772e23916ec134d58d97ab42851252da0c17ec4a81ed",
+      "size": 432665
+    },
+    {
+      "path": "bundles/character/member_small/res005_no042",
+      "bundleName": "character/member_small/res005_no042",
+      "sha256": "57061fd93a760ca10d23b5354a98cf4b753059c79383e579970645c3c7e4195e",
+      "size": 60525
+    },
+    {
+      "path": "bundles/character/member_small/res005_no043",
+      "bundleName": "character/member_small/res005_no043",
+      "sha256": "837d67cdb4f9ca5e386d5787efe879c92705db06a0c0642a2ba8feb0a463d88b",
+      "size": 196918
+    },
+    {
+      "path": "bundles/character/member_small/res005_no044",
+      "bundleName": "character/member_small/res005_no044",
+      "sha256": "3b62ba495de1ef878e0543dde40f45de06ec3188c2388eff9b93e93332137e87",
+      "size": 419492
+    },
+    {
+      "path": "bundles/character/member_small/res005_no045",
+      "bundleName": "character/member_small/res005_no045",
+      "sha256": "e5ff45f4ef969e4e3b941ddb31cafbb9efa0c25a215945c05ca9eb4fc69157a6",
+      "size": 396459
+    },
+    {
+      "path": "bundles/character/member_small/res005_no046",
+      "bundleName": "character/member_small/res005_no046",
+      "sha256": "599ed4724030175286c36ccff75a5508072258511ea23b4740c00d6f2da2e215",
+      "size": 420291
+    },
+    {
+      "path": "bundles/character/member_small/res005_no047",
+      "bundleName": "character/member_small/res005_no047",
+      "sha256": "69b02b5f6820ac12fb1b4bfd592a48390be34651715077005413e4c197ba7ccb",
+      "size": 423902
+    },
+    {
+      "path": "bundles/character/member_small/res005_no048",
+      "bundleName": "character/member_small/res005_no048",
+      "sha256": "b2193769c56fa546324706a6f30ac40fbce37d5947a28301ef3bc025cef9dc51",
+      "size": 418174
+    },
+    {
+      "path": "bundles/character/member_small/res005_no049",
+      "bundleName": "character/member_small/res005_no049",
+      "sha256": "e65e6559ac8fbc7ff101803697216a35d68960471a02d7f2a112e19b9c31276f",
+      "size": 73796
+    },
+    {
+      "path": "bundles/character/member_small/res005_no050",
+      "bundleName": "character/member_small/res005_no050",
+      "sha256": "ba3a8e3f7c01b6dda332f46176e026813c094d7e0bde371488bd6c65893c697f",
+      "size": 430143
+    },
+    {
+      "path": "bundles/character/member_small/res005_no051",
+      "bundleName": "character/member_small/res005_no051",
+      "sha256": "40d5265eb787b89e75e90ead38af937fc66a79a295be6537f3e14f17592ec8d3",
+      "size": 372587
+    },
+    {
+      "path": "bundles/character/member_small/res005_no052",
+      "bundleName": "character/member_small/res005_no052",
+      "sha256": "6c73dd8c857fc654854d2298511d4f25d900efba3672a0bed75a777544483402",
+      "size": 214227
+    },
+    {
+      "path": "bundles/character/member_small/res005_no053",
+      "bundleName": "character/member_small/res005_no053",
+      "sha256": "f1ebc972f09373131f684edc2f0ca2e41e564102046a208d61fcda9de43b8607",
+      "size": 422293
+    },
+    {
+      "path": "bundles/character/member_small/res005_no054",
+      "bundleName": "character/member_small/res005_no054",
+      "sha256": "105d458320f1a89b6bcac1e9cc0afd5e7ad960dce698890d120aa1fef08a759a",
+      "size": 435001
+    },
+    {
+      "path": "bundles/character/member_small/res005_no055",
+      "bundleName": "character/member_small/res005_no055",
+      "sha256": "1eeca45bfbed2ace3d8d62d305c0eb4335edd15e36efee988a462c4ca1c950df",
+      "size": 399758
+    },
+    {
+      "path": "bundles/character/member_small/res005_no056",
+      "bundleName": "character/member_small/res005_no056",
+      "sha256": "db5d8cd537c3331c521f71b678be8de2e5c1a40065044ddb011b7246e60e8626",
+      "size": 423347
+    }
+  ],
+  "bundleBytes": 17721333
+}
